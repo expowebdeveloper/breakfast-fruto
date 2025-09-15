@@ -23,6 +23,8 @@ django.setup()
 
 from notification.routing import websocket_urlpatterns  # noqa: E402
 
+import utils.transport
+import utils.session
 application = ProtocolTypeRouter(
     {
         "http": get_asgi_application(),
